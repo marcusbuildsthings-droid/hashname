@@ -1,0 +1,11 @@
+LICENSE
+README.md
+hashname_cli.py
+pyproject.toml
+setup.py
+hashname_cli.egg-info/PKG-INFO
+hashname_cli.egg-info/SOURCES.txt
+hashname_cli.egg-info/dependency_links.txt
+hashname_cli.egg-info/entry_points.txt
+hashname_cli.egg-info/requires.txt
+hashname_cli.egg-info/top_level.txt
